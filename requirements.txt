@@ -1,0 +1,11 @@
+numpy
+pandas
+mlflow
+scikit-learn
+scipy
+
+notebook
+ipykernel
+
+seaborn
+matplotlib

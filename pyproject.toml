@@ -1,0 +1,17 @@
+[project]
+name = "mlops-mlflow"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "ipykernel>=7.3.0",
+    "matplotlib>=3.11.1",
+    "mlflow>=3.15.1",
+    "notebook>=7.6.2",
+    "numpy>=2.4.6",
+    "pandas>=2.3.3",
+    "scikit-learn>=1.9.0",
+    "scipy>=1.17.1",
+    "seaborn>=0.13.2",
+]
